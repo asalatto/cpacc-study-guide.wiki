@@ -1,1 +1,0 @@
-# Domain Three - Standards, Laws, and Management Strategies
