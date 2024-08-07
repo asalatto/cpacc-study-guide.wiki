@@ -1,1 +1,0 @@
-# Domain One - Disabilities, Challenges, and Assistive Technologies
